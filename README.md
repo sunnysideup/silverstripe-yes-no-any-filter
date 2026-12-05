@@ -8,13 +8,23 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/yes-no-any-filter/d/monthly)](https://packagist.org/packages/sunnysideup/yes-no-any-filter)
 
 
-## Documentation
+## TL;DR
+
+### To fix ModelAdmin search:
+
+This is out of the box
 
 
+### Make summary field colourfull, use this:
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/yes-no-any-filter/classes.xhtml)
+
+```php
+private static $summary_fields = [
+    'IsReady.NiceAndColourfull' => 'Is Ready',
+    'IsClosed.NiceAndColourfullInvertedColours' => 'Closed',
+];
+
+```
 
 
 ## Requirements
